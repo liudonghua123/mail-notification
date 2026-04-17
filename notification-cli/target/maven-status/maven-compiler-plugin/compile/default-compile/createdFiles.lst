@@ -1,0 +1,4 @@
+com\wisedu\casp\cli\CommonOptions$AppConfig.class
+com\wisedu\casp\cli\NotificationCli.class
+com\wisedu\casp\cli\SendCmd.class
+com\wisedu\casp\cli\CommonOptions.class

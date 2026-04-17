@@ -1,0 +1,4 @@
+app:
+  base-url: "https://your-api-base-url"
+  app-id: "your-app-id"
+  app-secret: "your-app-secret"
